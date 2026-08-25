@@ -1,0 +1,21 @@
+name: Hello GitHub Actions
+
+on:
+  push:
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say Hello
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Print welcome message
+        run: echo "Hello! GitHub Actions is working."
+
+      - name: Print current date
+        run: date
+
+      - name: Print success message
+        run: echo "My first GitHub Actions workflow completed successfully!"
